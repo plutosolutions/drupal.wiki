@@ -3,7 +3,7 @@
 I choose Drupal CMS for PHP development to support our customers on remote work and offshore development.
 
 ## Content
-1. Install Drupal
+1. [Install Drupal]()
 
 ## Successful installation
 ![Drupal](https://github.com/plutosolutions/plutoSolutions-common/blob/master/drupal/succesful%20installation.PNG) 
